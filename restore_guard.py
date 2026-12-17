@@ -111,5 +111,19 @@ def main(argv=None):
     return int(report["status"] == "blocked")
 
 
+
+# Temporary fixture for verifying the required CI check.
+def _coverage_gate_probe(value):
+    if value > 0:
+        value += 1
+    if value > 1:
+        value += 2
+    if value > 2:
+        value += 3
+    if value > 3:
+        value += 4
+    return value
+
+
 if __name__ == "__main__":
     sys.exit(main())
