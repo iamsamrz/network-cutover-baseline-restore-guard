@@ -1,0 +1,7 @@
+[run]
+branch = True
+parallel = True
+source = restore_guard
+
+[report]
+precision = 1

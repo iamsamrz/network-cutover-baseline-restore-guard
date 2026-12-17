@@ -1,0 +1,3 @@
+- [ ] Run the tests locally.
+- [ ] Confirm line and branch coverage is at least 95%.
+- [ ] Record user-facing changes under [Unreleased](https://github.com/iamsamrz/network-cutover-baseline-restore-guard/blob/main/CHANGELOG.md#unreleased).
